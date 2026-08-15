@@ -28,7 +28,7 @@ El proyecto fue desarrollado como una aplicación práctica de los conocimientos
 
 ## Evidencia del desarrollo
 
-Durante el desarrollo se registraron **356 cambios** mediante Unity Version Control y se implementaron **24 sistemas**.
+Durante el desarrollo se registraron **356 cambios** mediante Unity Version Control y se implementaron **25 sistemas**.
 
 Las evidencias del proceso, capturas del juego, referencias visuales y material adicional se encuentran en los anexos del reporte del proyecto.
 
@@ -46,6 +46,6 @@ Juan Ramón Mercado Hernández
 
 ## Enlaces
 
-🎥 **Gameplay:** youtube.com/@ElCultoTeam
+🎥 **Gameplay:** https://www.youtube.com/@ElCultoTeam
 
 📄 **Reporte del proyecto:** https://docs.google.com/document/d/1rqmoIS1VghXKEOdcvYoze58PuR1CdHhS/edit?usp=sharing&ouid=115182268588531861451&rtpof=true&sd=true
